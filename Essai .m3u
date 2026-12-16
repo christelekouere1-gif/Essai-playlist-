@@ -1,0 +1,20 @@
+#EXTM3U 
+#EXTINF: -1 tvg-id= "CanalplusSeries.fr" tvg-name= "FR: Canal+ Serie HD" tvg-logo=""group-title= "FRANCE", FR : Canal+ Serie HD
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148327
+#EXTINF: -1 tvg-id= "CanalplusDecale.fr" tvg-name= "FR: Canal+ Sport 360 HD" tvg-logo=""group-title= "FRANCE", FR : Canal+ Sport 360 HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148330  
+#EXTINF: -1 tvg-id= "CanalplusFoot.fr" tvg-name= "FR: Canal+ Foot HD" tvg-logo=""group-title= "FRANCE", FR : Canal+ Foot HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/249225 
+#EXTINF: -1 tvg-id= "BeinSports3.fr" tvg-name= "FR: Bein Sports 3 HD" tvg-logo=""group-title= "FRANCE", FR : Bein sports 3 HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148305
+#EXTINF: -1 tvg-id= "CanalplusFamily.fr" tvg-name= "FR: Canal+ Family HD" tvg-logo=""group-title= "FRANCE", FR : Canal+ Family HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148331 
+#EXTINF: -1 tvg-id= "BeinSports2.fr" tvg-name= "FR: Bein Sports 2 HD" tvg-logo=""group-title= "FRANCE", FR : Bein sports 2 HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148311
+#EXTINF: -1 tvg-id= "CrimeDistrict.fr" tvg-name= "FR: Crime District HD" tvg-logo=""group-title= "FRANCE", FR : Crime District HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148346  
+#EXTINF: -1 tvg-id= "Canalplus.fr" tvg-name= "FR: Canal + HD" tvg-logo=""group-title= "FRANCE", FR : Canal+ HD 
+http://c.proserver.in:8080/9Qv4hEvvqBC/TYCwhbxmz7x/148333
+
+
+
